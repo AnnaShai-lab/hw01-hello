@@ -1,6 +1,6 @@
 # hw01-hello
 
-Node.jjs version:
+Node.js version:
 v26.14.0
 
 Git version:
